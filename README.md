@@ -45,13 +45,7 @@
   <img src="https://stats.justsong.cn/api/leetcode?username=xin-xian-d3&cn=true&theme=dark" alt="LeetCode Stats">
 </div>
 
-<div align="center">
 
-### ⏱️ WakaTime Coding Stats
-
-[![wakatime](https://wakatime.com/badge/user/7a4cc936-b904-49de-8e16-83b5cc7cf077.svg?style=for-the-badge)](https://wakatime.com/@7a4cc936-b904-49de-8e16-83b5cc7cf077)
-
-</div>
 
 
 
