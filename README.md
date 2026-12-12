@@ -61,12 +61,6 @@
 />
 </p>
 <p align="center">
-        <img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=El-12stu&theme=github-compact&hide_border=true&area=true&custom_title=Activity%20Graph" alt="Activity Graph" title="Activity Graph" />
-</p>
-
-
-
-<p align="center">
   <img width="1000" src="https://go-skill-icons.vercel.app/api/icons?i=c,java,spring,springbatch,springdatajpa,springsecurity,redis,mysql,neo4j,postgresql,sqlite,docker,kubernetes,nacos,rabbitmq,seata,elasticsearch,kafka,windows,vmwareworkstation,linux,websocket,idea,visualstudio,pycharm,tomcat,postman,jenkins,nginx,git&titles=true" alt="Backend & Middleware Tech Stack" />
 </p>
 
