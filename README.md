@@ -57,8 +57,12 @@
 
 <p align="center">
  <img
-  src="https://github-readme-stats-rho-two-82.vercel.app/api?username=El-12stu&show_icons=true&theme=dark&include_all_commits=true&count_private=true"
+  src="https://github-readme-stats.vercel.app/api?username=El-12stu&show_icons=true&theme=dark&include_all_commits=true&count_private=true"
+  alt="GitHub Stats"
 />
+</p>
+<p align="center">
+  <img width="800" src="https://readme-stats-theta-sepia.vercel.app/api/activity-graph?username=El-12stu&theme=dark" alt="GitHub Activity Graph" />
 </p>
 <p align="center">
   <img width="1000" src="https://go-skill-icons.vercel.app/api/icons?i=c,java,spring,springbatch,springdatajpa,springsecurity,redis,mysql,neo4j,postgresql,sqlite,docker,kubernetes,nacos,rabbitmq,seata,elasticsearch,kafka,windows,vmwareworkstation,linux,websocket,idea,visualstudio,pycharm,tomcat,postman,jenkins,nginx,git&titles=true" alt="Backend & Middleware Tech Stack" />
